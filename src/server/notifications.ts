@@ -146,7 +146,7 @@ export async function checkAndSendNotifications() {
           const fromEmail = process.env.RESEND_FROM_EMAIL || 'onboarding@resend.dev';
           let htmlContent = `
             <div style="font-family: sans-serif; padding: 20px; color: #333; line-height: 1.6; max-width: 600px; margin: 0 auto; border: 1px solid #eee; border-radius: 10px;">
-              <h2 style="color: #0ea5e9;">Forza 22 - Reporte de Obligaciones</h2>
+              <h2 style="color: #0ea5e9;">FiscalControlNom - Reporte de Obligaciones</h2>
               <p>Fecha: ${today.toLocaleDateString()}</p>
           `;
           if (overdueArr.length > 0) {
@@ -171,7 +171,7 @@ export async function checkAndSendNotifications() {
 
           if (targetEmails.length > 0) {
             await resendClient.emails.send({
-              from: `Forza <${fromEmail}>`,
+              from: `FiscalControlNom <${fromEmail}>`,
               to: targetEmails,
               subject: `Resumen de Obligaciones - ${today.toLocaleDateString()}`,
               html: htmlContent

@@ -99,7 +99,7 @@ export const Login: FC<LoginProps> = ({ onLoginSuccess }) => {
                         <div className="absolute inset-0 shadow-[inset_0_0_60px_rgba(0,0,0,0.8)] z-10 pointer-events-none rounded-[4.5rem]"></div>
                         <img 
                             src={APP_LOGO_URL} 
-                            alt="Forza Gerencia Logo" 
+                            alt="FiscalControlNom Logo" 
                             className="w-full h-full object-cover hover:scale-105 transition-transform duration-700 ease-out"
                         />
                     </div>
@@ -167,7 +167,7 @@ export const Login: FC<LoginProps> = ({ onLoginSuccess }) => {
 
             {/* Logo */}
             <div className="flex items-center gap-3 mb-10 h-12">
-                <img src={APP_LOGO_URL} alt="Forza Gerencia Logo" className="h-full w-auto object-contain" />
+                <img src={APP_LOGO_URL} alt="FiscalControlNom Logo" className="h-full w-auto object-contain" />
             </div>
 
             <div className="max-w-md w-full mx-auto">

@@ -110,7 +110,7 @@ export const Sidebar: FC<SidebarProps> = ({
                 {!imgError ? (
                     <img 
                     src={APP_LOGO_URL} 
-                    alt="Forza Gerencia Logo" 
+                    alt="FiscalControlNom Logo" 
                     className={`h-full w-auto object-contain transition-all duration-300 ${isCollapsed && !isMobileOpen ? 'scale-150 object-left' : ''}`} 
                     onError={() => setImgError(true)}
                     referrerPolicy="no-referrer"

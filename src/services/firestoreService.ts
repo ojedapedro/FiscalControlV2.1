@@ -208,7 +208,7 @@ export async function testConnection() {
 Possible causes:
 1. The database ID "${activeDbId}" does not exist in project "${firebaseConfig.default.projectId}".
 2. The database is still being provisioned.
-Try changing the "firestoreDatabaseId" back to "defaultforza22" if this error persists.`);
+Try changing the "firestoreDatabaseId" back to "defaultfiscalcontrolnom" if this error persists.`);
     } else {
       console.error(`Firestore connection test failed with an unexpected error on database "${activeDbId}":`, error);
     }

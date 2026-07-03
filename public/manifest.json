@@ -1,17 +1,17 @@
 
 {
-  "short_name": "Forza 22",
-  "name": "Forza 22",
+  "short_name": "FiscalControlNom",
+  "name": "FiscalControlNom",
   "description": "Sistema de gestión y auditoría fiscal para redes de tiendas.",
   "icons": [
     {
-      "src": "https://i.ibb.co/YFGy2wjg/a8933dc7cb4d97e76826bcf7a9169945-0-1776164238-1967.png",
+      "src": "https://i.ibb.co/JRtBB6md/Control-Fiscal-y-N-mina-Pro-2.png",
       "type": "image/jpeg",
       "sizes": "192x192",
       "purpose": "any maskable"
     },
     {
-      "src": "https://i.ibb.co/YFGy2wjg/a8933dc7cb4d97e76826bcf7a9169945-0-1776164238-1967.png",
+      "src": "https://i.ibb.co/JRtBB6md/Control-Fiscal-y-N-mina-Pro-2.png",
       "type": "image/jpeg",
       "sizes": "512x512",
       "purpose": "any maskable"
@@ -37,12 +37,12 @@
     {
       "name": "Cargar Pago",
       "url": "/?action=new_payment",
-      "icons": [{ "src": "https://i.ibb.co/YFGy2wjg/a8933dc7cb4d97e76826bcf7a9169945-0-1776164238-1967.png", "sizes": "192x192" }]
+      "icons": [{ "src": "https://i.ibb.co/JRtBB6md/Control-Fiscal-y-N-mina-Pro-2.png", "sizes": "192x192" }]
     },
     {
       "name": "Auditoría",
       "url": "/?action=approvals",
-      "icons": [{ "src": "https://i.ibb.co/YFGy2wjg/a8933dc7cb4d97e76826bcf7a9169945-0-1776164238-1967.png", "sizes": "192x192" }]
+      "icons": [{ "src": "https://i.ibb.co/JRtBB6md/Control-Fiscal-y-N-mina-Pro-2.png", "sizes": "192x192" }]
     }
   ],
   "start_url": "/",

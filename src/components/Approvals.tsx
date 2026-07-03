@@ -339,7 +339,7 @@ export const Approvals: React.FC<ApprovalsProps> = ({
         if (win) {
             win.document.write(`
             <html>
-                <head><title>Visor de Documento - Forza 22</title></head>
+                <head><title>Visor de Documento - FiscalControlNom</title></head>
                 <body style="margin:0; background-color:#1e293b; height:100vh; display:flex;">
                     <img src="${url}" style="max-width:100%; margin:auto; display:block;" />
                 </body>

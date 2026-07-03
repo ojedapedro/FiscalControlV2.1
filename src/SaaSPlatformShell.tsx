@@ -96,7 +96,7 @@ export const SaaSPlatformShell: React.FC = () => {
         </button>
         <div className="flex items-center gap-3 cursor-pointer" onClick={() => setActiveApp('hub')}>
           <div className="h-8 flex-shrink-0 flex items-center justify-center">
-            <img src={APP_LOGO_URL} alt="Forza Gerencia" className="h-10 w-auto object-contain" />
+            <img src={APP_LOGO_URL} alt="FiscalControlNom" className="h-10 w-auto object-contain" />
           </div>
         </div>
       </div>

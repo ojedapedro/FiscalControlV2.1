@@ -49,7 +49,7 @@ export const notificationService = {
         await api.sendWhatsApp(user.phone, message);
       }
       if (settings.emailEnabled && user.email) {
-        await api.sendEmail(user.email, 'Nuevo Pago Registrado - Forza 22', message.replace(/\*/g, ''));
+        await api.sendEmail(user.email, 'Nuevo Pago Registrado - FiscalControlNom', message.replace(/\*/g, ''));
       }
     }
   },
@@ -72,7 +72,7 @@ export const notificationService = {
       await api.sendWhatsApp(creator.phone, message);
     }
     if (settings.emailEnabled && creator.email) {
-      await api.sendEmail(creator.email, 'Pago Aprobado - Forza 22', message.replace(/\*/g, ''));
+      await api.sendEmail(creator.email, 'Pago Aprobado - FiscalControlNom', message.replace(/\*/g, ''));
     }
   },
 
@@ -95,7 +95,7 @@ export const notificationService = {
       await api.sendWhatsApp(creator.phone, message);
     }
     if (settings.emailEnabled && creator.email) {
-      await api.sendEmail(creator.email, 'Pago Devuelto - Forza 22', message.replace(/\*/g, ''));
+      await api.sendEmail(creator.email, 'Pago Devuelto - FiscalControlNom', message.replace(/\*/g, ''));
     }
   },
 
@@ -207,7 +207,7 @@ export const notificationService = {
         await api.sendWhatsApp(user.phone, message);
       }
       if (settings.emailEnabled && user.email) {
-        await api.sendEmail(user.email, 'Recordatorio de Pago - Forza 22', message.replace(/\*/g, ''));
+        await api.sendEmail(user.email, 'Recordatorio de Pago - FiscalControlNom', message.replace(/\*/g, ''));
       }
     }
   }

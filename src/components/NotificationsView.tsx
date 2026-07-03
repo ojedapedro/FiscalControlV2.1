@@ -319,11 +319,11 @@ export const NotificationsView: React.FC<NotificationsViewProps> = ({
 
     if (newAlertsCount > 0) {
       if (newAlertsCount === 1 && lastAlert) {
-        sendPushNotification('Forza 22', {
+        sendPushNotification('FiscalControlNom', {
           body: `${(lastAlert as AlertItem).storeName}: ${(lastAlert as AlertItem).title} - ${(lastAlert as AlertItem).timeLabel}`
         });
       } else {
-        sendPushNotification('Forza 22', {
+        sendPushNotification('FiscalControlNom', {
           body: `Tienes ${newAlertsCount} nuevas alertas de pagos.`
         });
       }
@@ -365,7 +365,7 @@ export const NotificationsView: React.FC<NotificationsViewProps> = ({
     setIsTesting(true);
     try {
       if (config.pushEnabled && Notification.permission === 'granted') {
-        sendPushNotification('Forza 22', {
+        sendPushNotification('FiscalControlNom', {
           body: 'Esta es una notificación de prueba.',
         });
       }

@@ -115,7 +115,7 @@ function App({ user }: AppProps = {}) {
 
     if (isStandalone && !hasShownPwaNotification) {
       if (Notification.permission === 'granted') {
-        sendPushNotification('¡Bienvenido a Forza 22!', {
+        sendPushNotification('¡Bienvenido a FiscalControlNom!', {
           body: 'Estás usando la aplicación en modo PWA.',
           icon: APP_LOGO_URL
         });
@@ -123,7 +123,7 @@ function App({ user }: AppProps = {}) {
       } else if (Notification.permission !== 'denied') {
         requestNotificationPermission().then(permission => {
           if (permission === 'granted') {
-            sendPushNotification('¡Bienvenido a Forza 22!', {
+            sendPushNotification('¡Bienvenido a FiscalControlNom!', {
               body: 'Estás usando la aplicación en modo PWA.',
               icon: APP_LOGO_URL
             });
@@ -430,7 +430,7 @@ function App({ user }: AppProps = {}) {
           const firestoreInfo = JSON.parse(message);
           const isOffline = firestoreInfo.error.includes('the client is offline');
           if (isOffline) {
-            errorMsg = `❌ Error: El cliente está offline. Verifique que la base de datos "${firestoreInfo.path?.includes('forza22bd') ? 'forza22bd' : 'seleccionada'}" exista y sea accesible.`;
+            errorMsg = `❌ Error: El cliente está offline. Verifique que la base de datos "${firestoreInfo.path?.includes('fiscalcontrolnombd') ? 'fiscalcontrolnombd' : 'seleccionada'}" exista y sea accesible.`;
           } else {
             errorMsg = `❌ Error Firestore (${firestoreInfo.operationType}) en ${firestoreInfo.path || 'desconocido'}: ${firestoreInfo.error}`;
           }
@@ -473,7 +473,7 @@ function App({ user }: AppProps = {}) {
       setPushPermission(permission);
       if (permission === 'granted') {
         sendPushNotification("¡Notificaciones Activadas!", {
-          body: "Ahora recibirás alertas importantes de Forza 22.",
+          body: "Ahora recibirás alertas importantes de FiscalControlNom.",
           icon: APP_LOGO_URL
         });
       }
@@ -1653,7 +1653,7 @@ function App({ user }: AppProps = {}) {
                         <Download size={20} />
                       </div>
                       <div>
-                        <p className="text-sm font-bold">Instala Forza 22</p>
+                        <p className="text-sm font-bold">Instala FiscalControlNom</p>
                         <p className="text-[10px] opacity-80">Accede más rápido y recibe notificaciones en tiempo real.</p>
                       </div>
                     </div>
@@ -1710,7 +1710,7 @@ function App({ user }: AppProps = {}) {
                       <Menu size={24} />
                   </button>
                   <div className="h-8 flex-shrink-0 flex items-center justify-center">
-                    <img src={APP_LOGO_URL} alt="Forza Gerencia" className="h-8 w-auto object-contain" />
+                    <img src={APP_LOGO_URL} alt="FiscalControlNom" className="h-8 w-auto object-contain" />
                   </div>
                </div>
                <div className="w-8"></div>

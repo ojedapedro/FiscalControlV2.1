@@ -237,7 +237,7 @@ export const InvoicingModule: React.FC<InvoicingModuleProps> = ({ currentUser, s
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify({
           to: invoice.clientEmail,
-          subject: `Factura ${invoice.number} - Forza 22`,
+          subject: `Factura ${invoice.number} - FiscalControlNom`,
           text: `Hola ${invoice.clientName},\n\nSe ha generado la factura ${invoice.number} por un monto de $${invoice.total.toLocaleString()}.\n\nNotas: ${invoice.notes || 'Ninguna'}`,
           html: `
             <div style="font-family: sans-serif; max-width: 600px; margin: auto; border: 1px solid #e2e8f0; border-radius: 8px; padding: 20px;">
@@ -249,7 +249,7 @@ export const InvoicingModule: React.FC<InvoicingModuleProps> = ({ currentUser, s
                 <p style="margin: 5px 0;"><strong>Fecha:</strong> ${invoice.issueDate}</p>
                 <p style="margin: 5px 0;"><strong>Monto Total:</strong> $${invoice.total.toLocaleString()}</p>
               </div>
-              <p style="color: #64748b; font-size: 12px;">Este es un sistema automático de Forza 22.</p>
+              <p style="color: #64748b; font-size: 12px;">Este es un sistema automático de FiscalControlNom.</p>
             </div>
           `
         })
